@@ -6,7 +6,7 @@ What to do on each day in seven Dutch cities: Amsterdam, Rotterdam, The Hague, U
 
 Every canal house is a day. Every lit window is something on: yellow is free, white is ticketed.
 
-- `events.json`: the events, a hand-picked static list for 22 December 2026 to 17 January 2027
+- Events: loaded from [petvicRec/vandaag-events](https://github.com/petvicRec/vandaag-events), so the list can be updated without touching the site
 - `app.js`: city, day and filter controls, and the event list
 - `canal.js`: the street (2D canvas) and its reflection (WebGL)
 

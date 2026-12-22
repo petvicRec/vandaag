@@ -1,4 +1,6 @@
 (async () => {
+  /* The events live in their own project, so they can be updated without touching the site. */
+  const EVENTS = 'https://raw.githubusercontent.com/petvicRec/vandaag-events/main/events.json';
   const CITIES = {
     'amsterdam': 'Amsterdam', 'rotterdam': 'Rotterdam', 'den-haag': 'The Hague', 'utrecht': 'Utrecht',
     'groningen': 'Groningen', 'eindhoven': 'Eindhoven', 'maastricht': 'Maastricht',
@@ -11,7 +13,7 @@
 
   let data;
   try {
-    const response = await fetch('events.json');
+    const response = await fetch(EVENTS);
     if (!response.ok) throw new Error(response.status);
     data = await response.json();
   } catch {
